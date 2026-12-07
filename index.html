@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5effb">
+  <meta name="description" content="A little birthday scrapbook made with love for Blush.">
+  <title>Happy Birthday, Blush</title>
+  <link rel="stylesheet" href="styles.css?v=birthday-phone-final">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="petal-drift" aria-hidden="true">
+    <span>✿</span><span>✧</span><span>❀</span><span>✦</span><span>✿</span>
+  </div>
+  <div class="page-flower-rain" id="pageFlowerRain" aria-hidden="true"></div>
+  <div class="cursor-flower" id="cursorFlower" aria-hidden="true">✿</div>
+
+  <section class="birthday-gate" id="birthdayGate" aria-labelledby="gateTitle" aria-live="polite">
+    <div class="gate-card">
+      <div class="gate-flower" aria-hidden="true">✿</div>
+      <p class="eyebrow">a little surprise is waiting</p>
+      <h1 id="gateTitle">For my<br><em>Blush</em>♡</h1>
+      <p class="gate-copy" id="gateCopy">Your birthday scrapbook opens at midnight…</p>
+      <div class="countdown" id="birthdayCountdown" aria-label="Time until the birthday surprise opens">
+        <div><strong id="countHours">00</strong><span>hours</span></div>
+        <i>:</i>
+        <div><strong id="countMinutes">00</strong><span>minutes</span></div>
+        <i>:</i>
+        <div><strong id="countSeconds">00</strong><span>seconds</span></div>
+      </div>
+      <p class="gate-timezone">opens at 12:00 AM · India time</p>
+      <div class="gate-confetti" id="gateConfetti" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <main id="site" class="site-shell">
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Back to the beginning">for Blush <span aria-hidden="true">✿</span></a>
+      <a class="top-link" href="#memories">birthday memories <span aria-hidden="true">↓</span></a>
+    </header>
+
+    <section class="hero section-card" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">today is all about you</p>
+        <h1>Happy<br><em>Birthday, Blush</em><span class="hero-heart" aria-hidden="true">♥</span></h1>
+        <p class="hero-intro">A little scrapbook of us, made to celebrate my favourite person.</p>
+        <a class="button button-primary" href="#birthday">Your birthday surprise <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-halo"></div>
+        <div class="hero-flower flower-one">✿</div>
+        <div class="hero-flower flower-two">❀</div>
+        <div class="hero-flower flower-three">✿</div>
+        <div class="hero-note">made with<br>all my heart</div>
+        <div class="hero-orbit orbit-one"></div>
+        <div class="hero-orbit orbit-two"></div>
+      </div>
+      <div class="hero-bottom-note"><span>♡</span> your little birthday universe <span>♡</span></div>
+    </section>
+
+    <section class="music-section section-card" id="music">
+      <div class="section-kicker"><span>01</span><i></i><span>one birthday song</span></div>
+      <div class="music-layout">
+        <div>
+          <p class="eyebrow">a little soundtrack for your day</p>
+          <h2>Your song</h2>
+          <p class="section-copy">One song, picked with all my love. Press play whenever you like.</p>
+        </div>
+        <div class="spotify-frame">
+          <iframe title="Play Pink + White by Frank Ocean on Spotify" src="https://open.spotify.com/embed/track/3xKsf9qdS1CyvXSMEid6g8?utm_source=generator&amp;theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="letter-section section-card" id="letter">
+      <div class="section-kicker"><span>02</span><i></i><span>a birthday note from my heart</span></div>
+      <div class="letter-layout">
+        <div class="letter-stamp" aria-hidden="true"><span>for</span><strong>K</strong><small>with love</small></div>
+        <div class="letter-copy">
+          <p class="eyebrow">a little note, just for you</p>
+          <h2>A little note<span aria-hidden="true">…</span></h2>
+          <p class="section-copy">A few words I wanted you to have on your special day.</p>
+          <button class="text-button" type="button" id="openLetter">Open your birthday note <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <article class="letter-paper" id="letterPaper" hidden>
+        <img class="handwritten-note" src="assets/handwritten-note.jpg" alt="The handwritten birthday note" loading="eager" decoding="async">
+      </article>
+    </section>
+
+    <section class="memory-section section-card" id="memories">
+      <div class="section-kicker"><span>03</span><i></i><span>little birthday memories</span></div>
+      <div class="memory-heading">
+        <div>
+          <p class="eyebrow">our little memories</p>
+          <h2>A little album<br><em>of us.</em></h2>
+        </div>
+        <div class="bouquet-mark" aria-hidden="true">✿<span>❀</span>✿</div>
+      </div>
+      <div class="scrapbook" aria-label="Photo memories together">
+        <figure class="photo-card photo-card-one"><img src="assets/photos/photo-1.jpg" alt="Blush smiling outdoors with a yellow flower in her hair" loading="lazy"><span class="tape tape-left" aria-hidden="true"></span></figure>
+        <figure class="photo-card photo-card-two"><img src="assets/photos/photo-2.jpg" alt="Blush standing beneath a big shady tree" loading="lazy"><span class="pressed-flower" aria-hidden="true">✿</span></figure>
+        <figure class="photo-card photo-card-three"><img src="assets/photos/photo-3.jpg" alt="Blush in a beautiful blue-green saree" loading="lazy"><span class="tape tape-right" aria-hidden="true"></span></figure>
+        <figure class="photo-card photo-card-four"><img src="assets/photos/photo-4.jpg" alt="Blush smiling in a saree" loading="lazy"><span class="pressed-flower flower-small" aria-hidden="true">❀</span></figure>
+        <figure class="photo-card photo-card-five"><img src="assets/photos/photo-5.jpg" alt="A playful close-up selfie of Blush" loading="lazy"><span class="tape tape-left" aria-hidden="true"></span></figure>
+        <figure class="photo-card photo-card-six"><img src="assets/photos/photo-6.jpg" alt="A playful mirror selfie of Blush" loading="lazy"><span class="pressed-flower" aria-hidden="true">✿</span></figure>
+        <figure class="photo-card photo-card-seven"><img src="assets/photos/photo-7.jpg" alt="Blush outdoors among palm leaves" loading="lazy"><span class="tape tape-right" aria-hidden="true"></span></figure>
+        <figure class="photo-card photo-card-eight"><img src="assets/photos/photo-8.jpg" alt="Blush standing among leafy garden plants" loading="lazy"><span class="pressed-flower flower-small" aria-hidden="true">❀</span></figure>
+      </div>
+      <p class="memory-note"><span aria-hidden="true">♡</span> some of my favourite moments are with you <span aria-hidden="true">♡</span></p>
+    </section>
+
+    <section class="birthday-section section-card" id="birthday">
+      <div class="section-kicker"><span>04</span><i></i><span>your birthday wish</span></div>
+      <p class="eyebrow birthday-eyebrow">close your eyes and make a wish</p>
+      <h2>A little cake<br><em>for my Blush.</em></h2>
+      <p class="section-copy">Tap below when you’re ready. I’ll be wishing for your happiest year yet.</p>
+      <div class="birthday-cake-wrap" aria-label="A little birthday cake with three candles">
+        <div class="birthday-sparkle sparkle-one" aria-hidden="true">✦</div>
+        <div class="birthday-sparkle sparkle-two" aria-hidden="true">✧</div>
+        <div class="birthday-candles" aria-hidden="true">
+          <span class="birthday-candle candle-one"><i></i></span>
+          <span class="birthday-candle candle-two"><i></i></span>
+          <span class="birthday-candle candle-three"><i></i></span>
+        </div>
+        <div class="cake-top" aria-hidden="true">♡　✿　♡</div>
+        <div class="cake-layer cake-top-layer" aria-hidden="true"></div>
+        <div class="cake-layer cake-bottom-layer" aria-hidden="true"><span>✿</span><span>❀</span><span>✿</span></div>
+        <div class="cake-plate" aria-hidden="true"></div>
+      </div>
+      <button class="button button-primary make-wish-button" id="makeWish" type="button">Make a wish ✨</button>
+      <p class="birthday-message" id="birthdayMessage" aria-live="polite" hidden>Happy birthday, Blush! I hope this year brings you so many reasons to smile. I love you endlessly 🤎</p>
+      <div class="birthday-confetti" id="birthdayConfetti" aria-hidden="true"></div>
+    </section>
+
+    <footer class="site-footer">
+      <span aria-hidden="true">✿</span>
+      <p>happy birthday, Blush — made with love</p>
+      <span aria-hidden="true">✿</span>
+    </footer>
+  </main>
+
+</body>
+</html>

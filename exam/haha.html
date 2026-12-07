@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>student registration</title>
+        <style>
+            body{font-family:san-serif;display:flex;justify-content:center;background-color:azure;}
+            form{width: 300px;}
+            input,select{width:100%;margin:6px 0 12px;padding:6px;box-sizing:border-box;}
+        </style>
+    </head>
+    <body>
+        <form>
+            <h2 align="center">student register</h2>
+            <label>name</label>
+            <input type="text" placeholder="enter name" required>
+            <label>email</label>
+            <input type="email" placeholder="enter email" required>
+            <label>phone number</label>
+            <input type="tel" placeholder="10 digit number" pattern="[0-9]{10}" required>
+            <label>age</label>
+            <input type="number" min="17" max="30" placeholder="17-30" required>
+            <label>date of birth</label>
+            <input type="date"required>
+            <label>course</label>
+            <select required>
+                <option value="">select course</option>
+                <option>bca 1st year</option>
+                <option>bca 2nd year</option>
+            </select>
+            <input type="submit" value="register">
+        </form>
+    </body>
+</html>
